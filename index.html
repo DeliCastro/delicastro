@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeliCastro Confeitaria</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--v:#4a1a2c;--b:#f4ebdd;--c:#b5783a;--m:#6d4a35;--o:#e2a72e;--k:#2a1a16;--bg:#fffaf3}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Jost,system-ui,sans-serif;background:var(--bg);color:var(--k)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--v);margin:0}
+button,select,input,textarea{font:inherit}
+.hero{background:#fff;text-align:center;padding:22px 16px 6px;border-bottom:1px solid var(--b)}
+.hero img{width:min(360px,88vw);height:auto;display:block;margin:0 auto 10px}
+.hero p{margin:0 0 12px;color:var(--m);font-size:14px}
+.gs{background:var(--b);padding:12px 16px;text-align:center;border-bottom:1px solid #e6d8c3}.gs h3{font-size:20px;margin-bottom:6px}.gs div{display:flex;flex-wrap:wrap;gap:6px 8px;justify-content:center}.gs span{background:#fff;border:1px solid var(--c);border-radius:99px;padding:3px 12px;font-size:14px;color:var(--m)}.gs span b{color:var(--v);font-size:16px}
+.nat{background:var(--v);color:var(--b);padding:14px 16px;text-align:center}
+.nat h2{color:var(--o);font-size:26px}.nat p{margin:2px 0 0;font-size:14px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--b)}
+.tabs button{flex:none;border:1px solid var(--c);background:#fff;color:var(--m);padding:7px 14px;border-radius:99px;cursor:pointer}
+.tabs button.on{background:var(--v);color:#fff;border-color:var(--v)}
+.tabs button.xm{border-color:var(--o);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;padding:16px;max-width:1100px;margin:auto;padding-bottom:110px}
+.card{background:#fff;border:1px solid var(--b);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:var(--b) center/cover;display:grid;place-items:center;font:700 40px 'Cormorant Garamond',serif;color:var(--c);position:relative}
+.bd{position:absolute;top:8px;left:8px;background:var(--o);color:var(--v);font-size:12px;font-weight:500;padding:2px 9px;border-radius:99px}
+.cb{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}.cb h3{font-size:21px;line-height:1.15}
+.pr{color:var(--c);font-weight:500}.cb button{margin-top:auto}
+.b{background:var(--v);color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer}
+.b.s{background:#fff;color:var(--v);border:1px solid var(--v)}.b.r{background:#fff;color:#a22;border:1px solid #a22}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:#fff;border-top:1px solid var(--b);display:none;z-index:6}
+.bar button{width:100%;max-width:600px;display:block;margin:auto;background:var(--c);padding:13px}
+#md{position:fixed;inset:0;background:#0007;display:none;align-items:flex-end;justify-content:center;z-index:9}
+.sh{background:#fff;width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:20px;position:relative}
+.sh label{display:block;margin:10px 0;font-size:14px;color:var(--m)}
+.sh select,.sh input,.sh textarea{display:block;width:100%;padding:9px;border:1px solid #cdbba6;border-radius:8px;background:#fff;margin-top:3px}
+.x{position:absolute;top:8px;right:12px;border:0;background:0;font-size:28px;cursor:pointer;color:var(--m)}
+.ln{display:flex;gap:8px;justify-content:space-between;border-bottom:1px solid var(--b);padding:8px 0;font-size:14px}
+.ln input{width:70px;display:inline-block}.t{font-size:18px}
+.info{background:var(--b);border-radius:8px;padding:10px 12px;font-size:13px;color:var(--m);margin:10px 0}
+footer{text-align:center;padding:24px 16px 120px;color:var(--m);font-size:14px;border-top:1px solid var(--b)}footer a{color:var(--v)}
+.adm{max-width:900px;margin:auto;padding:16px 16px 60px}
+.adm .tabs{position:static;padding:12px 0}
+.row{display:grid;grid-template-columns:64px 1fr;gap:10px;background:#fff;border:1px solid var(--b);border-radius:10px;padding:10px;margin-bottom:10px;align-items:start}
+.row .ph{aspect-ratio:1;font-size:22px;cursor:pointer;border-radius:8px;overflow:hidden}
+.row input[type=text],.row input[type=number],.row select{width:100%;padding:6px;border:1px solid #cdbba6;border-radius:6px;margin-bottom:6px;background:#fff}
+.z{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}.z input{width:90px!important;margin:0!important}
+.oc{background:#fff;border:1px solid var(--b);border-radius:10px;padding:12px;margin-bottom:10px;font-size:14px}
+.oc b{color:var(--v)}
+.ps{background:#fff3cd;color:#6b4d00;padding:12px 16px;text-align:center;font-size:14px}</style></head><body>
+<div id="app"></div><div id="md"></div>
+<script type=module>
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {getFirestore,collection,doc,setDoc,deleteDoc,onSnapshot,increment,query,orderBy} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged,sendPasswordResetEmail} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+/* ===== Utilitários ===== */
+const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+R=v=>(+v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),L=s=>s.split(','),
+WA='5571982938820',
+SV={P:'15 a 20 pessoas',M:'20 a 28 pessoas',G:'25 a 35 pessoas',GG:'35 a 56 pessoas'};
+const NK=L('Brigadeiro,Brigadeiro branco,Casadinho,Doce de leite,Limão,Ninho com geleia de morangos,Ninho com geleia de maracujá,Maracujá'),
+MS=L('Baunilha,Chocolate,Vermelha'),
+TT=L('Abacaxi com coco,Amendoim com Brigadeiro,Brigadeiro tradicional,Brigadeiro branco,Beijinho,Chocolate com maracujá,Chocolate com morango,Doce de leite,Doce de leite com Ameixa,Doce de leite com coco,Limão,Ninho,Ninho com nutella,Ninho com morango,Maracujá,Olho de sogra,Prestígio,Paçoca');
+
+/* ===== Dados iniciais (seus produtos) ===== */
+function seed(){const P=[];let i=0;
+const A=(c,n,z,o=[],f='')=>P.push({id:++i,c,n,z:typeof z=='number'?[['',z]]:z,o,f,on:1,img:''});
+const U=(c,s)=>s.split(';').forEach(x=>{const[a,b,o]=x.split('|');A(c,a,+b,o?[['Sabor',L(o)]]:[],'u')});
+const nk=[['Recheio',NK],['Massa',MS]],tt=[['Recheio',TT],['Massa',MS]],sz=a=>a.map((v,k)=>[['P','M','G','GG'][k],v]);
+A('Natal','Naked Cake (P)',120,nk,'p');A('Natal','Pudim',70);A('Natal','Mini guirlanda (12 cm)',20);A('Natal','Caixinha com 12 brownies',50);
+[['Torta de limão',65,125],['Pavê',70,130],['Banoffee',70,130],['Mousse de maracujá trufado',70,130],['Abacaxi com coco',75,135],['Brownie casadinho',85,145],['Choconinho',75,135],['Supreme de morango',80,140]]
+.forEach(([n,a,b])=>A('Natal','Travessa de '+n,[['1 L',a],['2 L',b]]));
+A('Naked Cake','Naked Cake (P)',140,nk);
+A('Tortas de chantilly','Torta de chantilly',sz([135,170,205,250]),tt);
+A('Tortas de ganache','Torta de ganache',sz([140,180,215,270]),tt);
+U('Salgados fritos','Bolinha|1.7|Queijo,Mista;Boliviano|1.7;Coxinha|1.7|Frango,Carne seca,Calabresa;Croquete|1.8|Frango,Carne,Calabresa;Pastel|2|Carne moída,Frango,Calabresa,Misto;Quibe|1.7;Risole|1.7|Frango,Carne moída,Misto');
+U('Salgados assados','Empada|1.7|Frango,Carne moída;Enroladinho|2|Salsinha,Misto;Esfiha|2|Carne,Frango;Pastel de forno|2;Bauru|2.3');
+U('Salgados finos','Barquete|2.7|Frango com requeijão e batata palha,Peito de peru,Camarão;Empada fina|2.5|Bacalhau,Camarão;Quiche|2.7|Camarão,Carne seca com cebola caramelizada,Bacon com cebola caramelizada,Sertaneja,Queijo;Trouxinha|2.3|Camarão,Frango,Peito de peru,Carne');
+A('Empadão','Torta salgada (empadão)',[['P',125],['M',160]],[['Sabor',L('Frango,Carne moída,Frango com catupiry|15,Carne seca|15,Sertaneja|15,Bacalhau|15,Camarão|15')]],'a');
+U('Doces tradicionais','Brigadeiro|2;Brigadeiro branco|2;Brigadeiro colorido|2;Brigadeiro Ninho|2;Beijinho|2;Casadinho|2.2;Cupcake Chantininho simples|6;Cupcake Brigadeiro|6;Cupcake Brigadeiro branco|6');
+U('Doces finos','Bicho de pé|2.3;Brigadeiro com amendoim|2.3;Brigadeiro churros|2.3;Brigadeiro paçoca|2.3;Brigadeiro Ninho com nutella|2.5;Brigadeiro tortinha de limão|2.3;Brigadeiro Oreo|2.5;Copinho chocolate|3;Copinho coco|3;Copinho maracujá|3;Morango coberto|3.2;Uva coberta|3.2;Mini Brownie brigadeiro|3.5;Mini Brownie doce de leite|3.5;Mini Brownie coberto|3.5;Trufa Casadinho|2.3;Trufa Maracujá|2.3;Trufa Prestígio|2.3;Trufa Sensação|2.3;Trufa de limão|2.3;Trufa crocante|2.3');
+return P}
+
+/* ===== Camada de dados =====
+   HOJE: salva no navegador (localStorage), só para testar.
+   DEPOIS: estas duas funções passam a ler/gravar no Firebase (Firestore). */
+const DEF={d1:3,d2:5,lim:250,min:20,ent:0,modo:'combinar',fixa:0,bairros:[],pausa:0,pMsg:'',bloq:[],limDia:0,hTxt:'',hIni:'',hFim:''},cl=()=>JSON.parse(JSON.stringify(DEF));
+let S={p:[],o:[],natal:true,cfg:cl()},OC={},last={};
+function load(){try{const x=JSON.parse(localStorage.dc1);if(x&&x.p)return x}catch(e){}return{p:seed(),o:[],natal:true,pw:''}}
+const toD=p=>({...p,z:JSON.stringify(p.z),o:JSON.stringify(p.o)}),fromD=d=>({...d,z:JSON.parse(d.z),o:JSON.parse(d.o)}),er=e=>alert('Não foi possível salvar: '+(e.code||e));
+function occ(d,k){setDoc(doc(db,'ocupacao',d),{n:increment(k)},{merge:true}).catch(er)}
+function chk(){if(S.ready&&!S.p.length&&ok()){S.p=seed();save()}}
+function save(){if(!ok())return;
+ S.p.forEach(p=>{const j=JSON.stringify(p);if(last['p'+p.id]!==j){last['p'+p.id]=j;setDoc(doc(db,'produtos',''+p.id),toD(p)).catch(er)}});
+ Object.keys(last).forEach(k=>{if(k[0]=='p'&&!S.p.some(p=>'p'+p.id==k)){delete last[k];deleteDoc(doc(db,'produtos',k.slice(1))).catch(er)}});
+ const c=JSON.stringify({natal:S.natal,cfg:S.cfg});if(last.cfg!==c){last.cfg=c;setDoc(doc(db,'config','site'),{natal:S.natal,cfg:S.cfg}).catch(er)}
+ S.o.forEach(o=>{const j=JSON.stringify(o);if(last['o'+o.id]!==j){last['o'+o.id]=j;setDoc(doc(db,'pedidos',''+o.id),o).catch(er)}});
+ Object.keys(last).forEach(k=>{if(k[0]=='o'&&!S.o.some(o=>'o'+o.id==k)){delete last[k];deleteDoc(doc(db,'pedidos',k.slice(1))).catch(er)}})}
+
+/* ===== Cálculo ===== */
+const ex=x=>+x.split('|')[1]||0,nm=x=>x.split('|')[0],
+val=(p,zi,sel,q)=>(p.z[zi][1]+sel.reduce((s,x)=>s+ex(x),0))*q,
+desc=(p,l)=>[p.z.length>1?'Tam. '+p.z[l.z][0]:'',...l.sel.map(nm)].filter(Boolean).join(' · ');
+let C=[],cat='',AF='',tab='ped';
+
+/* ===== Loja ===== */
+function route(){location.hash=='#admin'?admin():store()}
+function store(){
+ const cats=[...new Set(S.p.filter(p=>p.on&&(S.natal||p.c!='Natal')).map(p=>p.c))];
+ if(!cats.includes(cat))cat=cats[0];
+ const list=S.p.filter(p=>p.on&&p.c==cat),n=C.reduce((s,l)=>s+l.q,0),tot=C.reduce((s,l)=>s+val(S.p.find(p=>p.id==l.pid),l.z,l.sel,l.q),0);
+ $('#app').innerHTML=`<div class=hero><img src=logo.png alt="DeliCastro Confeitaria"><p>${S.cfg.ent?'Retirada ou entrega':'Retirada no Alto do Cabrito'} · Encomendas com ${S.cfg.d1} a ${S.cfg.d2} dias de antecedência</p></div>
+ ${cat.startsWith('Tortas de')?`<div class=gs><h3>Guia de tamanhos das tortas</h3><div>${Object.entries(SV).map(([k,v])=>`<span><b>${k}</b> serve ${v}</span>`).join('')}</div></div>`:''}
+ ${S.cfg.pausa?`<div class=ps>${E(S.cfg.pMsg||'Estamos com os pedidos pausados no momento. Volte em breve!')}</div>`:''}
+ ${S.natal?`<div class=nat><h2>Natal na DeliCastro</h2><p>Naked cake em promoção, travessas, pudim e mais. Encomende já.</p></div>`:''}
+ <div class=tabs>${cats.map(c=>`<button class="${c==cat?'on ':''}${c=='Natal'?'xm':''}" data-a=cat data-c="${E(c)}">${E(c)}</button>`).join('')}</div>
+ <div class=grid>${list.map(p=>{const mn=Math.min(...p.z.map(z=>z[1])),u=p.f.includes('u');
+ return`<div class=card><div class=ph style="${p.img?`background-image:url(${p.img})`:''}">${p.img?'':'DC'}${p.f.includes('p')?'<span class=bd>Promoção</span>':''}</div>
+ <div class=cb><h3>${E(p.n)}</h3><div class=pr>${p.z.length>1||p.f.includes('a')?'a partir de ':''}${R(mn)}${u?' a unidade':''}</div><button class=b data-a=pick data-id=${p.id}>Escolher</button></div></div>`}).join('')}</div>
+ <footer>Pedido mínimo: ${S.cfg.min} unidades de cada item (doces e salgados).<br>Pagamento combinado pelo WhatsApp; 50% antecipado confirma o pedido.<br>
+ 1ª Travessa Ana Piedade, Alto do Cabrito<br>${S.cfg.hTxt?E(S.cfg.hTxt)+'<br>':''}<a href="https://wa.me/${WA}">(71) 98293-8820</a> · <a href="https://instagram.com/delicastro.confeitaria">@delicastro.confeitaria</a><br><a href="#admin">Área da confeiteira</a></footer>
+ <div class=bar style="display:${n&&!S.cfg.pausa?'block':'none'}"><button class=b data-a=cart>Ver pedido (${n}) · ${R(tot)}</button></div>`}
+
+function pick(id){if(S.cfg.pausa)return alert('Pedidos pausados no momento.');const p=S.p.find(x=>x.id==id),u=p.f.includes('u');
+ $('#md').innerHTML=`<div class=sh><button class=x data-a=close>×</button><h3>${E(p.n)}</h3>
+ ${p.z.length>1?`<label>Tamanho<select id=pz>${p.z.map((z,i)=>`<option value=${i}>${z[0]}${p.c.startsWith('Tortas de')&&SV[z[0]]?' ('+SV[z[0]]+')':''} — ${R(z[1])}</option>`).join('')}</select></label>`:''}
+ ${p.o.map(o=>`<label>${E(o[0])}<select class=po>${o[1].map(x=>`<option value="${E(x)}">${E(nm(x))}${ex(x)?` (+${R(ex(x))})`:''}</option>`).join('')}</select></label>`).join('')}
+ <label>Quantidade${u?` (mínimo de ${S.cfg.min} unidades de cada item no pedido)`:''}<input id=pq type=number min=1 value=${u?S.cfg.min:1}></label>
+ <p class=t>Total: <b id=pt></b></p><button class=b data-a=add data-id=${id}>Adicionar ao pedido</button></div>`;
+ $('#md').style.display='flex';pt()}
+function cur(){const p=S.p.find(x=>x.id==$('#md .b').dataset.id);return{p,z:+($('#pz')?.value||0),sel:[...document.querySelectorAll('.po')].map(s=>s.value),q:Math.max(1,+$('#pq').value||1)}}
+function pt(){const c=cur();$('#pt').textContent=R(val(c.p,c.z,c.sel,c.q))}
+
+const dias=()=>C.reduce((s,l)=>s+(S.p.find(p=>p.id==l.pid).f.includes('u')?l.q:0),0)>=S.cfg.lim?S.cfg.d2:S.cfg.d1;
+const dataOk=d=>!d?'':S.cfg.bloq.includes(d)?'Não estamos aceitando pedidos para essa data.':(S.cfg.limDia>0&&(OC[d]||0)>=S.cfg.limDia)?'Essa data já está lotada. Escolha outra.':'';
+function cart(){const tot=C.reduce((s,l)=>s+val(S.p.find(p=>p.id==l.pid),l.z,l.sel,l.q),0),d=new Date();d.setDate(d.getDate()+dias());
+ $('#md').innerHTML=`<div class=sh><button class=x data-a=close>×</button><h3>Seu pedido</h3>
+ ${C.map((l,i)=>{const p=S.p.find(x=>x.id==l.pid);return`<div class=ln><div><b>${E(p.n)}</b><br>${E(desc(p,l))}</div><div>${R(val(p,l.z,l.sel,l.q))}<br><input type=number min=1 value=${l.q} data-q=${i}> <button class="b r" data-a=del data-i=${i}>×</button></div></div>`}).join('')||'<p>Seu pedido está vazio.</p>'}
+ <p class=t>Total: <b>${R(tot)}</b></p>
+ ${C.length?`${S.cfg.ent?`<label>Como prefere receber?<select id=ctipo><option>Retirada</option><option>Entrega</option></select></label>
+ <div id=ce style="display:none"><label>Endereço de entrega<textarea id=ca rows=2></textarea></label>${S.cfg.modo=='bairro'?`<label>Bairro<select id=cb>${S.cfg.bairros.map(x=>`<option value="${E(x)}">${E(nm(x))} (+${R(ex(x))})</option>`).join('')}</select></label>`:`<div class=info>${S.cfg.modo=='fixa'?`Taxa de entrega: ${R(S.cfg.fixa)} (somada ao total).`:'A taxa de entrega será combinada pelo WhatsApp.'}</div>`}</div>`:''}
+ <label>Seu nome<input id=cn></label><label>WhatsApp<input id=ct type=tel placeholder="(71) 90000-0000"></label>
+ <div id=cdm style="color:#a22;font-size:13px"></div>
+ <label>Data de ${S.cfg.ent?'retirada ou entrega':'retirada'} (mínimo ${dias()} dias)<input id=cd type=date min=${d.toLocaleDateString('sv-SE')}></label>
+ <label>Horário de ${S.cfg.ent?'retirada ou entrega':'retirada'}<input id=ch type=time ${S.cfg.hIni?'min='+S.cfg.hIni:''} ${S.cfg.hFim?'max='+S.cfg.hFim:''}></label>${S.cfg.hIni&&S.cfg.hFim?`<small>Horários entre ${S.cfg.hIni} e ${S.cfg.hFim}</small>`:''}
+ <div class=info>Antecedência mínima: ${S.cfg.d1} dias para bolos e pedidos com menos de ${S.cfg.lim} doces/salgados; ${S.cfg.d2} dias a partir de ${S.cfg.lim} unidades.</div>
+ <label>Observações<textarea id=co rows=2></textarea></label>
+ <div class=info>${S.cfg.ent?'Retirada ou entrega. Endereço da loja: ':'Retirada em '}1ª Travessa Ana Piedade, Alto do Cabrito. O pagamento é combinado pelo WhatsApp: 50% antecipado confirma o pedido.</div>
+ <button class=b data-a=send style="width:100%">Enviar pedido pelo WhatsApp</button>`:''}</div>`;
+ $('#md').style.display='flex'}
+
+function send(){const nome=$('#cn').value.trim(),tel=$('#ct').value.trim(),data=$('#cd').value,hora=$('#ch').value;
+ if(!nome||!tel||!data||!hora)return alert('Preencha nome, WhatsApp, data e horário.');
+ if(data<$('#cd').min)return alert('A data precisa ser daqui a '+dias()+' dias ou mais.');
+ if(S.cfg.pausa)return alert('Pedidos pausados no momento.');
+ const em=dataOk(data);if(em)return alert(em);
+ if(S.cfg.hIni&&hora<S.cfg.hIni||S.cfg.hFim&&hora>S.cfg.hFim)return alert('Escolha um horário entre '+S.cfg.hIni+' e '+S.cfg.hFim+'.');
+ const q={};C.forEach(l=>q[l.pid]=(q[l.pid]||0)+l.q);
+ for(const id in q){const p=S.p.find(x=>x.id==id);if(p.f.includes('u')&&q[id]<S.cfg.min)return alert(`${p.n}: o mínimo é ${S.cfg.min} unidades (você pediu ${q[id]}).`)}
+ if($('#ctipo')&&$('#ctipo').value=='Entrega'&&!$('#ca').value.trim())return alert('Informe o endereço de entrega.');
+ const ls=C.map(l=>{const p=S.p.find(x=>x.id==l.pid);return{n:p.n,d:desc(p,l),q:l.q,v:val(p,l.z,l.sel,l.q)}}),sub=ls.reduce((s,l)=>s+l.v,0),ent=!!$('#ctipo')&&$('#ctipo').value=='Entrega',end=ent?$('#ca').value.trim():'',taxa=ent?(S.cfg.modo=='fixa'?+S.cfg.fixa:S.cfg.modo=='bairro'?ex($('#cb')?.value||''):0):0,tot=sub+taxa,
+ o={id:Date.now(),t:new Date().toISOString(),nome,tel,data,hora,ent,end,taxa,obs:$('#co').value,l:ls,tot,st:'Novo'};
+ setDoc(doc(db,'pedidos',''+o.id),o).then(()=>occ(data,1)).catch(()=>alert('Não conseguimos registrar o pedido no sistema, mas você pode enviá-lo pelo WhatsApp.'));
+ const m=`*Novo pedido DeliCastro*\nNome: ${nome}\nWhatsApp: ${tel}\n${ent?'Entrega':'Retirada'}: ${data.split('-').reverse().join('/')} às ${hora}\n${ent?'Endereço: '+end+'\n':''}\n`+ls.map(l=>`• ${l.q}x ${l.n}${l.d?' ('+l.d+')':''} — ${R(l.v)}`).join('\n')+`${ent?'\nTaxa de entrega: '+(S.cfg.modo=='combinar'?'a combinar':R(taxa)):''}\n\n*Total: ${R(tot)}*`+(o.obs?`\nObs: ${o.obs}`:'');
+ C=[];$('#md').innerHTML=`<div class=sh><h3>Pedido enviado!</h3><p>Seu pedido foi registrado. Falta só confirmar pelo WhatsApp: se a conversa não abriu, toque no botão abaixo.</p><a class=b style="display:block;text-align:center;text-decoration:none" href="https://wa.me/${WA}?text=${encodeURIComponent(m)}" target=_blank>Abrir WhatsApp</a><br><button class="b s" data-a=close style="width:100%">Voltar ao cardápio</button></div>`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank');store()}
+
+/* ===== Admin ===== */
+const ok=()=>!!au.currentUser;
+function admin(){let h='<div class=adm><h2>Área da DeliCastro</h2>';
+ if(!ok()){h+=`<div class=info>Acesso só para a confeiteira.</div>
+ <div class=sh style="max-width:360px;padding:0"><label>E-mail<input id=em type=email></label><label>Senha<input id=pw type=password></label><button class=b data-a=login>Entrar</button></div><p><a href="#">← Voltar ao cardápio</a></p></div>`;
+  return $('#app').innerHTML=h}
+ const cats=[...new Set(S.p.map(p=>p.c))];AF=cats.includes(AF)?AF:cats[0];
+ h+=`<div class=tabs>${[['ped','Pedidos'],['pro','Produtos'],['aju','Ajustes']].map(t=>`<button class="${tab==t[0]?'on':''}" data-a=tab data-t=${t[0]}>${t[1]}</button>`).join('')}<button data-a=exit>Sair</button></div>`;
+ if(tab=='ped')h+=(S.o.length?S.o.map(o=>`<div class=oc><b>${E(o.nome)}</b> · ${E(o.tel)} · ${o.ent?'entrega':'retirada'} ${o.data.split('-').reverse().join('/')}${o.hora?' às '+o.hora:''}<br>${o.l.map(l=>`${l.q}x ${E(l.n)}${l.d?' ('+E(l.d)+')':''}`).join('<br>')}<br>${o.ent?'Endereço: '+E(o.end)+'<br>':''}${o.obs?'Obs: '+E(o.obs)+'<br>':''}<b>${R(o.tot)}</b><br>
+  <select data-f=st data-oid=${o.id}>${['Novo','Confirmado (50% pago)','Pronto','Retirado','Cancelado'].map(s=>`<option ${s==o.st?'selected':''}>${s}</option>`).join('')}</select> <button class="b r" data-a=delo data-oid=${o.id}>Apagar</button></div>`).join(''):'<p>Nenhum pedido ainda.</p>');
+ if(tab=='pro')h+=`<div class=z style="margin-bottom:12px"><select id=af data-f=af>${cats.map(c=>`<option ${c==AF?'selected':''}>${E(c)}</option>`).join('')}</select><button class=b data-a=newp>+ Novo produto</button></div>`+
+  S.p.filter(p=>p.c==AF).map(p=>`<div class=row><label class=ph style="${p.img?`background-image:url(${p.img})`:''}">${p.img?'':'+ foto'}<input type=file accept=image/* hidden data-f=img data-pid=${p.id}></label>
+  <div><input type=text value="${E(p.n)}" data-f=n data-pid=${p.id}>
+  <div class=z>${p.z.map((z,i)=>`${z[0]?E(z[0]):'Preço'} R$<input type=number step=0.1 min=0 value=${z[1]} data-f=z data-zi=${i} data-pid=${p.id}>`).join('')}</div><br>
+  ${p.o.map((o,i)=>`<label style="display:block;font-size:13px;margin:6px 0">${E(o[0])} (um por linha; escreva +15 depois do nome para acréscimo)<textarea rows=${Math.min(8,o[1].length+1)} data-f=opt data-oi=${i} data-pid=${p.id} style="width:100%;padding:6px;border:1px solid #cdbba6;border-radius:6px">${E(o[1].map(x=>{const[a,b]=x.split('|');return b?a+' +'+b:a}).join('\n'))}</textarea></label>`).join('')}<button class="b s" data-a=newo data-pid=${p.id}>+ Lista de opções</button><br><br>
+  <div class=z><select data-f=c data-pid=${p.id}>${cats.map(c=>`<option ${c==p.c?'selected':''}>${E(c)}</option>`).join('')}</select>
+  <label><input type=checkbox ${p.on?'checked':''} data-f=on data-pid=${p.id}> Visível</label>
+  <label><input type=checkbox ${p.f.includes('p')?'checked':''} data-f=promo data-pid=${p.id}> Promoção</label>
+  <button class="b r" data-a=delp data-pid=${p.id}>Excluir</button></div></div></div>`).join('');
+ if(tab=='aju')h+=`<label class=z><input type=checkbox ${S.natal?'checked':''} data-f=natal> Mostrar a temporada de Natal (banner e aba em destaque)</label>
+  <h3 style="margin-top:18px">Prazos e pedido mínimo</h3>${[['d1','Dias de antecedência (bolos e pedidos menores)'],['d2','Dias de antecedência (pedidos grandes)'],['lim','Pedido grande a partir de quantas unidades de doces/salgados'],['min','Pedido mínimo de unidades por item (doces/salgados)']].map(([k,l])=>`<label class=z>${l}: <input type=number min=1 value=${S.cfg[k]} data-f=cfg data-k=${k}></label>`).join('')}
+  <h3 style="margin-top:18px">Agenda e horários</h3>
+  <label class=z><input type=checkbox ${S.cfg.pausa?'checked':''} data-f=cfgb data-k=pausa> Pausar pedidos (o site mostra o aviso abaixo e não aceita pedidos)</label>
+  <label style="display:block;margin:8px 0;font-size:14px">Aviso de pausa<input type=text value="${E(S.cfg.pMsg)}" data-f=cfgt data-k=pMsg placeholder="Ex.: Voltamos a receber pedidos dia 20" style="width:100%;padding:8px;border:1px solid #cdbba6;border-radius:6px"></label>
+  <label style="display:block;margin:8px 0;font-size:14px">Limite de pedidos por dia (0 = sem limite)<input type=number min=0 value=${S.cfg.limDia} data-f=cfgn data-k=limDia style="width:100px;padding:8px;border:1px solid #cdbba6;border-radius:6px;display:block"></label>
+  <div style="display:flex;gap:6px;align-items:center;margin:8px 0;font-size:14px;flex-wrap:wrap">Bloquear data: <input type=date id=bd style="padding:6px"><button class="b s" data-a=addb>Bloquear</button></div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;font-size:14px">${S.cfg.bloq.map(d=>`<span class=info style="margin:0">${d.split('-').reverse().join('/')} <button data-a=delb data-d=${d} style="border:0;background:0;cursor:pointer;font-size:16px">×</button></span>`).join('')||'Nenhuma data bloqueada.'}</div>
+  <label style="display:block;margin:8px 0;font-size:14px">Horário de funcionamento (aparece no rodapé)<input type=text value="${E(S.cfg.hTxt)}" data-f=cfgt data-k=hTxt placeholder="Ex.: Seg a Sáb, 9h às 18h" style="width:100%;padding:8px;border:1px solid #cdbba6;border-radius:6px"></label>
+  <div style="font-size:14px;margin:8px 0">Retirada/entrega entre <input type=time value="${S.cfg.hIni}" data-f=cfgt data-k=hIni style="padding:6px"> e <input type=time value="${S.cfg.hFim}" data-f=cfgt data-k=hFim style="padding:6px"> (vazio = qualquer horário)</div>
+  <h3 style="margin-top:18px">Entrega</h3><label class=z><input type=checkbox ${S.cfg.ent?'checked':''} data-f=cfgb data-k=ent> Aceitar entregas (desligado = só retirada)</label>
+  <label class=z>Taxa de entrega: <select data-f=cfgs data-k=modo>${[['combinar','Combinada pelo WhatsApp'],['fixa','Valor fixo'],['bairro','Por bairro']].map(([v,l])=>`<option value=${v} ${S.cfg.modo==v?'selected':''}>${l}</option>`).join('')}</select></label>
+  <label class=z>Valor fixo (R$): <input type=number min=0 step=0.5 value=${S.cfg.fixa} data-f=cfgn data-k=fixa></label>
+  <label style="display:block;font-size:13px;margin:6px 0">Bairros e taxas (um por linha, ex.: Alto do Cabrito +8)<textarea rows=5 data-f=bai style="width:100%;padding:6px;border:1px solid #cdbba6;border-radius:6px">${E(S.cfg.bairros.map(x=>{const[a,b]=x.split('|');return b?a+' +'+b:a}).join('\n'))}</textarea></label>
+  <p><button class="b s" data-a=npw>Trocar senha</button></p>`;
+ $('#app').innerHTML=h+'</div>'}
+
+function resize(file,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.7))};im.src=r.result};r.readAsDataURL(file)}
+
+/* ===== Eventos ===== */
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,d=t.dataset;
+ if(e.target.id=='md')return;
+ if(a=='cat'){cat=d.c;store()}
+ else if(a=='pick')pick(d.id)
+ else if(a=='close'){$('#md').style.display='none';route()}
+ else if(a=='add'){const c=cur(),k=C.find(l=>l.pid==c.p.id&&l.z==c.z&&l.sel.join()==c.sel.join());k?k.q+=c.q:C.push({pid:c.p.id,z:c.z,sel:c.sel,q:c.q});$('#md').style.display='none';store()}
+ else if(a=='cart')cart()
+ else if(a=='del'){C.splice(+d.i,1);cart()}
+ else if(a=='send')send()
+ else if(a=='login'){signInWithEmailAndPassword(au,$('#em').value.trim(),$('#pw').value).then(()=>route()).catch(()=>alert('E-mail ou senha incorretos.'))}
+ else if(a=='exit'){signOut(au);location.hash='';route()}
+ else if(a=='tab'){tab=d.t;admin()}
+ else if(a=='delo'){if(confirm('Apagar este pedido?')){const x=S.o.find(o=>o.id==d.oid);if(x&&x.st!='Cancelado')occ(x.data,-1);S.o=S.o.filter(o=>o.id!=d.oid);save();admin()}}
+ else if(a=='newp'){S.p.push({id:Math.max(0,...S.p.map(p=>p.id))+1,c:AF,n:'Novo produto',z:[['',0]],o:[],f:'',on:1,img:''});save();admin()}
+ else if(a=='delp'){if(confirm('Excluir este produto?')){S.p=S.p.filter(p=>p.id!=d.pid);save();admin()}}
+ else if(a=='newo'){const n=prompt('Nome da lista (ex.: Sabor, Recheio, Massa):');if(n){S.p.find(p=>p.id==d.pid).o.push([n,['Opção 1']]);save();admin()}}
+ else if(a=='addb'){const v=$('#bd').value;if(v&&!S.cfg.bloq.includes(v)){S.cfg.bloq.push(v);S.cfg.bloq.sort();save();admin()}}
+ else if(a=='delb'){S.cfg.bloq=S.cfg.bloq.filter(x=>x!=d.d);save();admin()}
+ else if(a=='npw'){sendPasswordResetEmail(au,au.currentUser.email).then(()=>alert('Enviamos um e-mail para você trocar a senha.')).catch(er)}
+});
+document.addEventListener('input',e=>{if(e.target.id=='pq'||e.target.classList.contains('po'))pt()});
+document.addEventListener('change',e=>{const t=e.target,f=t.dataset.f,q=t.dataset.q;
+ if(q!==undefined){C[+q].q=Math.max(1,+t.value||1);return cart()}
+ if(t.id=='cd'){$('#cdm').textContent=dataOk(t.value);return}
+ if(t.id=='ctipo')return $('#ce').style.display=t.value=='Entrega'?'block':'none';
+ if(t.id=='pz')return pt();
+ if(!f)return;const p=S.p.find(x=>x.id==t.dataset.pid);
+ if(f=='af'){AF=t.value;return admin()}
+ if(f=='cfg')S.cfg[t.dataset.k]=Math.max(1,+t.value||1);
+ else if(f=='cfgb')S.cfg[t.dataset.k]=t.checked?1:0;
+ else if(f=='cfgs')S.cfg[t.dataset.k]=t.value;
+ else if(f=='cfgt')S.cfg[t.dataset.k]=t.value;
+ else if(f=='cfgn')S.cfg[t.dataset.k]=Math.max(0,+t.value||0);
+ else if(f=='bai')S.cfg.bairros=t.value.split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^(.*?)\s*\+\s*(\d+(?:[.,]\d+)?)$/);return m?m[1]+'|'+m[2].replace(',','.'):x+'|0'});
+ else if(f=='natal')S.natal=t.checked;
+ else if(f=='st'){const x=S.o.find(o=>o.id==t.dataset.oid),a=x.st=='Cancelado',b=t.value=='Cancelado';if(a!=b)occ(x.data,b?-1:1);x.st=t.value}
+ else if(f=='img')return resize(t.files[0],u=>{p.img=u;save();admin()});
+ else if(f=='opt'){const l=t.value.split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^(.*?)\s*\+\s*(\d+(?:[.,]\d+)?)$/);return m?m[1]+'|'+m[2].replace(',','.'):x});if(!l.length)return admin();p.o[+t.dataset.oi][1]=l}
+ else if(f=='n')p.n=t.value;
+ else if(f=='z')p.z[+t.dataset.zi][1]=+t.value||0;
+ else if(f=='c'){p.c=t.value;AF=t.value;save();return admin()}
+ else if(f=='on')p.on=t.checked?1:0;
+ else if(f=='promo')p.f=t.checked?p.f+'p':p.f.replace('p','');
+ save()});
+$('#md').addEventListener('click',e=>{if(e.target.id=='md'){$('#md').style.display='none';route()}});
+/* ===== Firebase ===== */
+const app=initializeApp({apiKey:"AIzaSyCAPEoYHMFA-CcBnHAOhfMKduEhLI8kME4",authDomain:"delicastro-a6865.firebaseapp.com",projectId:"delicastro-a6865",storageBucket:"delicastro-a6865.firebasestorage.app",messagingSenderId:"696355670031",appId:"1:696355670031:web:7630be7b58898166e8bb7a"}),db=getFirestore(app),au=getAuth(app);
+onSnapshot(collection(db,'produtos'),s=>{S.p=s.docs.map(d=>fromD(d.data())).sort((a,b)=>a.id-b.id);S.p.forEach(p=>last['p'+p.id]=JSON.stringify(p));S.ready=1;chk();if(!s.metadata.hasPendingWrites)route()});
+onSnapshot(doc(db,'config','site'),d=>{if(d.exists()){const v=d.data();S.natal=v.natal;S.cfg=Object.assign(cl(),v.cfg);last.cfg=JSON.stringify({natal:S.natal,cfg:S.cfg})}if(!d.metadata.hasPendingWrites)route()});
+onSnapshot(collection(db,'ocupacao'),s=>{OC={};s.forEach(d=>OC[d.id]=d.data().n||0)});
+let uo=null;
+onAuthStateChanged(au,u=>{uo&&uo();uo=null;if(u){uo=onSnapshot(query(collection(db,'pedidos'),orderBy('t','desc')),s=>{S.o=s.docs.map(d=>d.data());S.o.forEach(o=>last['o'+o.id]=JSON.stringify(o));if(!s.metadata.hasPendingWrites)route()})}else{S.o=[];Object.keys(last).forEach(k=>{if(k[0]=='o')delete last[k]})}chk();route()});
+window.onhashchange=route;route();
+</script></body></html>
